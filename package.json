@@ -1,0 +1,16 @@
+{
+  "name": "saralweb-sde-assignment",
+  "version": "1.0.0",
+  "description": "Persistent Priority Queue - Saralweb SDE Assignment",
+  "main": "module.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "priority-queue",
+    "data-structure",
+    "persistent-storage"
+  ],
+  "author": "Ayushi",
+  "license": "ISC"
+}
